@@ -1,3 +1,4 @@
+
 [
   {
     "slug": "budget-planner",
@@ -11,13 +12,13 @@
     "name": "Daily Productivity Planner",
     "description": "Plan your daily tasks, priorities, and goals.",
     "price": 3.99,
-    "checkout_url": "https://py.pl/GJvFblSFdjfETYtZnbn2RA"
+    "checkout_url": "https://py.pl/BnhqMQSus08Yo8Es6oIwfw"
   },
   {
     "slug": "small-business-kit",
     "name": "Small Business Starter Kit",
     "description": "Organize your business ideas, expenses, and daily operations.",
     "price": 9.99,
-    "checkout_url": "https://py.pl/GJvFblSFdjfETYtZnbn2RA"
+    "checkout_url": "https://py.pl/YWAJAlx8fUlUcABWDITMkw"
   }
 ]
