@@ -1,0 +1,24 @@
+
+[
+  {
+    "slug": "budget-planner",
+    "name": "Monthly Budget Planner",
+    "description": "A simple planner to organize bills, spending, and savings.",
+    "price": 4.99,
+    "checkout_url": ""
+  },
+  {
+    "slug": "daily-planner",
+    "name": "Daily Productivity Planner",
+    "description": "Plan your daily tasks, priorities, and goals.",
+    "price": 3.99,
+    "checkout_url": ""
+  },
+  {
+    "slug": "small-business-kit",
+    "name": "Small Business Starter Kit",
+    "description": "Organize your business ideas, expenses, and daily operations.",
+    "price": 9.99,
+    "checkout_url": ""
+  }
+]
