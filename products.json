@@ -1,12 +1,11 @@
 
 [
-  {
-    "slug": "budget-planner",
-    "name": "Monthly Budget Planner",
-    "description": "A simple planner to organize bills, spending, and savings.",
-    "price": 4.99,
-    "checkout_url": "https://py.pl/GJvFblSFdjfETYtZnbn2RA"
-  },
+"slug": "budget-planner",
+"name": "Weekly Money & Life Planner",
+"price": 8.00,
+"checkout_url": "https://payhip.com/b/EOhwe"
+  
+  
   {
     "slug": "daily-planner",
     "name": "Daily Productivity Planner",
