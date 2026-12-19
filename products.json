@@ -1,5 +1,3 @@
-"checkout_url": "https://payhip.com/b/EOhwe"
-  
 
 [
   {
@@ -7,19 +5,18 @@
     "name": "Weekly Money & Life Planner",
     "price": 8.00,
     "checkout_url": "https://payhip.com/b/EOhwe"
-  
-  
+  },
   {
     "slug": "daily-planner",
     "name": "Daily Productivity Planner",
-    "description": "Plan your daily tasks, priorities, and goals.",
+    "description": "Plan your daily tasks, priorities, and productivity.",
     "price": 3.99,
     "checkout_url": "https://py.pl/BnhqMQSus08Yo8Es6oIwfw"
   },
   {
     "slug": "small-business-kit",
     "name": "Small Business Starter Kit",
-    "description": "Organize your business ideas, expenses, and daily operations.",
+    "description": "Organize your business ideas and get started.",
     "price": 9.99,
     "checkout_url": "https://py.pl/YWAJAlx8fUlUcABWDITMkw"
   }
