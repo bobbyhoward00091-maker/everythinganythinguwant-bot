@@ -3,6 +3,7 @@
   {
     "slug": "budget-planner",
     "name": "Weekly Money & Life Planner",
+    "description": "Plan your weekly budget, money, and everyday life.",
     "price": 8.00,
     "checkout_url": "https://payhip.com/b/EOhwe"
   },
@@ -24,14 +25,14 @@
     "slug": "ai-influencer-starter-kit",
     "name": "AI Influencer Starter Kit",
     "description": "Build your virtual brand with AI, content ideas, viral hooks, captions, a 30-day launch plan, and monetization guidance.",
-    "price": 9.74,
+    "price": 12.99,
     "checkout_url": "https://payhip.com/b/F2mDt"
   },
   {
     "slug": "ai-influencer-empire",
     "name": "AI Influencer Empire",
     "description": "Create your virtual star and build a faceless brand with AI content tools, growth strategies, monetization ideas, and a 30-day content plan.",
-    "price": 7.49,
+    "price": 9.99,
     "checkout_url": "https://payhip.com/b/Jlxvg"
   }
 ]
