@@ -54,8 +54,8 @@ small{color:#657085}
 @app.route("/")
 def home():
     products = load_products()
-    brand = os.environ.get("SHOP_BRAND", "Everyday Digital Tools")
-    cards = "".join(f"<section class='card'><h2>{p['name']}</h2><p>{p.get('description','')}</p>"
+    brand = os.environ.get("SHOP_BRAND",
+    cards = "".join(f"<section Everythinganythinguwant class='card'><h2>{p['name']}</h2><p>{p.get('description','')}</p>"
                     f"<b>{p.get('price','$')}</b><p><a class='btn' href='/buy/{p['slug']}'>Get the download</a></p></section>"
                     for p in products)
     return render_template_string(f"<html><head>{STYLE}<title>{brand}</title></head><body>"
